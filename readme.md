@@ -116,3 +116,11 @@ https://github.com/0720xxz/astrbot_plugin_niufu.git
 
 感谢孙笑川的bolcky  
 作者：内战狂热爱好者
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/vnum?theme=dark&v=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/vnum?theme=light&v=6" />
+    <img src="https://ghstats.0720xxz.com/x/vnum?theme=dark&v=6" alt="访客" />
+  </picture>
+</div>
